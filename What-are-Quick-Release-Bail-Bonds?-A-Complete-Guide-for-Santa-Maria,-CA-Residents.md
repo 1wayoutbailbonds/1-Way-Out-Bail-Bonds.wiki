@@ -6,8 +6,7 @@ An arrest is a tough and confusing experience for the person and their family. K
 
 When someone gets arrested, a court or someone in charge might set a bail amount. Bail is like a promise that the person will show up to their court hearings. If the person cannot pay the bail amount, a bail bond agency can help for a fee. They have to follow the rules and laws.
 
-The process is like this: the agency gathers information about the person, looks at the bail amount and the charges, does the paperwork and then posts the bond. Families who want to get their loved one out might look for quick release bail bonds in Santa Maria, California. [_**Contact**_]
-(mailto:bail.ke1647@gmail.com) a licensed bail bond agency to learn how the process works and what steps to take next.
+The process is like this: the agency gathers information about the person, looks at the bail amount and the charges, does the paperwork and then posts the bond. Families who want to get their loved one out might look for quick release bail bonds in Santa Maria, California. [_**Contact**_](mailto:bail.ke1647@gmail.com) a licensed bail bond agency to learn how the process works and what steps to take next.
 
 **What Does "Quick Release" Mean?**
 
