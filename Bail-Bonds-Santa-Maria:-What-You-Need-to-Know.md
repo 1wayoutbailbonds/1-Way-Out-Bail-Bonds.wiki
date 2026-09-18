@@ -14,7 +14,7 @@ Navigating the system can seem daunting, especially when emotions run high. Here
 
 **2. Bail Hearing:** A judge sets the bail amount, factoring in the alleged offense, flight risk, and criminal history.
 
-**3. Choosing a Bail Bond:** If the bail is unaffordable, families contact a [Bail Bondsman](https://1-wayoutbailbonds.com/).
+**3. Choosing a Bail Bond:** If the bail is unaffordable, families contact a [_**Bail Bondsman**_](https://1-wayoutbailbonds.com/).
 
 **4. Paperwork and Payment:** The bond agent handles the paperwork. The family pays the fee, and sometimes, collateral like a house or car is required.
 
