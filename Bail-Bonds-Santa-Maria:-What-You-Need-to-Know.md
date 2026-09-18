@@ -32,7 +32,7 @@ There are two main types:
 
 **• Voluntary Departure Bond:** Allows the individual to leave the country voluntarily within a set period.
 
-Because immigration proceedings are federal, these bonds can be more complicated and expensive. [Contact](mailto:bail.ke1647@gmail.com) an experienced agent for guidance through the immigration bond process.
+Because immigration proceedings are federal, these bonds can be more complicated and expensive. [_**Contact**_](mailto:bail.ke1647@gmail.com) an experienced agent for guidance through the immigration bond process.
 
 **Why Bail Amounts Vary in Santa Maria**
 
