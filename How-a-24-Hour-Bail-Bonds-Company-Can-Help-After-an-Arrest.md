@@ -1,6 +1,6 @@
 An arrest can be a confusing experience for individuals and their families. It is important to understand the bail process and know who to contact during this time. A [_**24 Hour Bail Bonds Company**_](https://1-wayoutbailbonds.com/bail-bonds/) can provide help any time of the day or night. This support helps families understand their choices, manage paperwork and work toward getting someone out of custody.
 
-![alt](<img width="600" height="550" alt="image" src="https://github.com/user-attachments/assets/cd5e5d45-b71d-4339-99e4-b635adfe73b7" />)
+![alt](img width="600" height="550" alt="image" src="https://github.com/user-attachments/assets/cd5e5d45-b71d-4339-99e4-b635adfe73b7")
 
 **Understanding the Bail Process**
 
